@@ -2,7 +2,7 @@
 
 **A comparison of naive and stable algorithms**
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/argabi/PhD-COM701--Numerical-Mathematics-and-Computing/blob/main/PhD-COM701.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/argabi/PhD-COM701--Numerical-Mathematics-and-Computing/blob/master/PhD-COM701.ipynb)
 
 Research project for the PhD course **COM701 – Numerical Mathematics and Computing**.
 
